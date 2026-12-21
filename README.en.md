@@ -37,10 +37,20 @@ Pass a skill name from the table below to `--skill`. It matches the `name` field
 | Skill | Purpose | Category | Version |
 | --- | --- | --- | --- |
 | [`git-commit`](skills/Development/git-commit/SKILL.md) | Drafts Git commit messages, checks the staged changes, and creates and verifies local commits when explicitly authorized. Use for “msg”, “commit msg”, “写提交信息”, “提交前检查”, “提交”, or “创建 commit” in a Git context. | `Development` | 1.0.0 |
-| [`upgrade-atomui-package-references`](skills/Development/upgrade-atomui-package-references/SKILL.md) | Use only for AtomUI NuGet dependency upgrades and API Break migrations in downstream projects outside the AtomUI framework source repository, including “upgrade AtomUI to the latest version” or “请升级 AtomUI 到最新版本”. | `Development` | 1.0.0 |
+| [`upgrade-project-atomui`](skills/Development/upgrade-project-atomui/SKILL.md) | Assess or upgrade AtomUI NuGet packages in consuming apps and libraries. Check API breaks, migrate C#, AXAML and themes, and diagnose build or runtime regressions outside the framework repository. | `Development` | 1.3.0 |
 | [`review-and-fix-atomui-ecosystem-code-comments`](skills/Development/review-and-fix-atomui-ecosystem-code-comments/SKILL.md) | Use when reviewing or fixing source comments in AtomUI and its ecosystem projects, including missing XML documentation, control and theme contracts, or staged pre-commit comment reviews. | `Development` | 1.0.0 |
 
 [AtomUI source comment guidelines (v1.0 reference, Chinese)](skills/Development/review-and-fix-atomui-ecosystem-code-comments/references/atomui-code-comment-guidelines.md)
+
+## Upgrade AtomUI in your project
+
+```bash
+npx skills add AtomUI/AtomUI.Skills --skill upgrade-project-atomui
+```
+
+Ask your assistant to “upgrade AtomUI to the latest stable release and verify the project” or “assess the impact of this version without editing files.” If you have already upgraded, share the error and target version.
+
+`upgrade-atomui-package-references` has been renamed to `upgrade-project-atomui`. Install the new name and update explicit invocations. Once you confirm the new skill is available, disable the old copy.
 
 ## Contributing
 

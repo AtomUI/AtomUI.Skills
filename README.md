@@ -37,10 +37,20 @@ npx skills add AtomUI/AtomUI.Skills --skill git-commit
 | 技能 | 用途 | 分类 | 版本 |
 | --- | --- | --- | --- |
 | [`git-commit`](skills/Development/git-commit/SKILL.md) | 检查 Git 暂存改动，按仓库约定起草提交消息，并在用户明确授权后创建和核验本地提交。 | `Development` | 1.0.0 |
-| [`upgrade-atomui-package-references`](skills/Development/upgrade-atomui-package-references/SKILL.md) | 仅用于 AtomUI 框架源码仓库以外的下游项目，覆盖「请升级 AtomUI 到最新版本」及相关 NuGet 引用升级和 API Break 迁移。 | `Development` | 1.0.0 |
+| [`upgrade-project-atomui`](skills/Development/upgrade-project-atomui/SKILL.md) | 评估和升级客户项目中的 AtomUI 包，逐条核对 API Breaks，迁移 C#、AXAML 和主题，验证实际交互。 | `Development` | 1.3.0 |
 | [`review-and-fix-atomui-ecosystem-code-comments`](skills/Development/review-and-fix-atomui-ecosystem-code-comments/SKILL.md) | 检查并补齐 AtomUI 及生态项目中的源码注释，覆盖公开 API、控件与主题契约、实现说明和提交前暂存审查。 | `Development` | 1.0.0 |
 
 [AtomUI 源码注释规范（1.0 详细参考）](skills/Development/review-and-fix-atomui-ecosystem-code-comments/references/atomui-code-comment-guidelines.md)
+
+## 升级项目中的 AtomUI
+
+```bash
+npx skills add AtomUI/AtomUI.Skills --skill upgrade-project-atomui
+```
+
+在项目中告诉助手「将 AtomUI 升到最新稳定版并验证」，或「先评估升级到指定版本的影响，不要改文件」。如果已经升级，可以直接提供报错和目标版本。
+
+原技能 `upgrade-atomui-package-references` 已更名为 `upgrade-project-atomui`。已安装旧版的开发者请按新名称安装并更新显式调用。确认新技能可用后，再停用旧副本。
 
 ## 贡献指南
 

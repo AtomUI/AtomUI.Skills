@@ -1,0 +1,32 @@
+{
+  "key": "upgrade-project-atomui",
+  "version": "1.3.0",
+  "author": "AtomUI",
+  "license": "MIT",
+  "repositoryUrl": "https://github.com/AtomUI/AtomUI.Skills/tree/release/1.0/skills/Development/upgrade-project-atomui",
+  "tags": [
+    "atomui",
+    "nuget",
+    "dependency-upgrade",
+    "api-migration",
+    "avalonia",
+    "axaml"
+  ],
+  "languages": {
+    "zh-Hans": {
+      "name": "升级项目中的 AtomUI",
+      "summary": "评估和升级客户项目中的 AtomUI 包，逐条核对 API Breaks，迁移 C#、AXAML 和主题，验证实际交互。",
+      "description": "支持指定版本和只读评估。升级前按旧声明定位每个用法，只自动处理等价改名。升级后逐框架核对改动、复核每处命中并验证关键行为，列出缺失的证据与未覆盖范围。"
+    },
+    "zh-Hant": {
+      "name": "升級專案中的 AtomUI",
+      "summary": "評估及升級客戶專案中的 AtomUI 套件，逐項核對 API Breaks，遷移 C#、AXAML 和佈景主題，驗證實際互動。",
+      "description": "支援指定版本及唯讀評估。升級前依舊版宣告定位每個用法，只自動處理等價的重新命名。升級後逐一核對目標架構和每處命中，驗證關鍵行為，列出缺少的證據與未涵蓋的範圍。"
+    },
+    "en": {
+      "name": "Upgrade AtomUI in Your Project",
+      "summary": "Assess or upgrade AtomUI NuGet packages in consuming apps and libraries. Check API breaks, migrate C#, AXAML and themes, and diagnose build or runtime regressions outside the framework repository.",
+      "description": "Choose a version or request a read-only assessment. Locate each use against the original declarations and automate only equivalent renames. Verify each affected location and critical behavior per target framework, and report missing evidence and untested paths."
+    }
+  }
+}

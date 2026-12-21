@@ -10,7 +10,7 @@
           "priority": 1000
         },
         {
-          "key": "upgrade-atomui-package-references",
+          "key": "upgrade-project-atomui",
           "priority": 1000
         },
         {
