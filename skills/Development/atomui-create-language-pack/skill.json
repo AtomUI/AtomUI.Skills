@@ -1,0 +1,42 @@
+{
+  "key": "atomui-create-language-pack",
+  "version": "1.0.0",
+  "author": "AtomUI",
+  "license": "MIT",
+  "repositoryUrl": "https://github.com/AtomUI/AtomUI.Skills/tree/release/1.0/skills/Development/atomui-create-language-pack",
+  "tags": [
+    "atomui",
+    "localization",
+    "i18n",
+    "xliff",
+    "nuget",
+    "avalonia"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "agents": [
+    "claude-code",
+    "codex",
+    "cursor"
+  ],
+  "languages": {
+    "zh-Hans": {
+      "name": "创建与维护 AtomUI 多语言包",
+      "summary": "为采用 AtomUI Localization 的第三方或官方组件创建、更新和验证 XLIFF 2.1 静态 NuGet 语言包，支持标准 PackageReference 引入。",
+      "description": "## 适用场景\n\n为组件库增加一种语言，或在组件升级后补齐新增和变更的译文。可从组件源码、NuGet 包或已有 XLIFF 开始，第三方作者可以在独立仓库工作。\n\n## 交付与验收\n\n按模块生成翻译工程，保留已审校译文和备注，并列出待复核条目。审校通过后，打包并用独立 AtomUI 应用通过标准 `PackageReference` 验证语言切换。多个模块可以用纯依赖聚合包统一分发。"
+    },
+    "zh-Hant": {
+      "name": "建立與維護 AtomUI 多語言套件",
+      "summary": "為採用 AtomUI Localization 的第三方或官方元件建立、更新及驗證 XLIFF 2.1 靜態 NuGet 語言套件，支援標準 PackageReference 引用方式。",
+      "description": "## 適用情境\n\n為元件庫新增語言，或在元件升級後補齊新增及變更的譯文。可從元件原始碼、NuGet 套件或現有 XLIFF 開始，第三方作者可以在獨立儲存庫工作。\n\n## 交付與驗收\n\n依模組建立翻譯專案，保留已審校的譯文與備註，並列出待複核項目。審校通過後，封裝並以獨立 AtomUI 應用程式透過標準 `PackageReference` 驗證語言切換。多個模組可透過只含相依性的彙總套件統一發行。"
+    },
+    "en": {
+      "name": "Create and Maintain AtomUI Language Packs",
+      "summary": "Creates, updates and verifies static XLIFF 2.1 NuGet language packs when adding a locale or syncing translations for third-party or official components that use AtomUI Localization and standard PackageReference integration.",
+      "description": "## When to use it\n\nAdd a language to a component library or reconcile translations after a component upgrade. Start from source projects, NuGet packages or existing XLIFF files in an independent repository.\n\n## Deliverables and checks\n\nCreate one project per module, preserve reviewed translations and notes, and list entries that need review. After review, pack the translations and test language switching in a separate AtomUI application using standard `PackageReference` entries. A dependency-only package can group multiple modules."
+    }
+  }
+}

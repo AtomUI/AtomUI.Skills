@@ -2,7 +2,7 @@
 
 [简体中文](README.md)
 
-A collection of skills for AI coding assistants working in the AtomUI ecosystem. Draft Git commit messages, review and fix code comments, upgrade AtomUI dependencies in consuming projects, and apply API migrations.
+A collection of skills for AI coding assistants working in the AtomUI ecosystem. Draft Git commit messages, review and fix code comments, upgrade AtomUI dependencies in consuming projects, apply API migrations, and create and maintain language packs.
 
 The skills follow the Agent Skills open standard and support Claude Code, Codex, and Cursor. [Agent Skills specification](https://agentskills.io/specification)
 
@@ -39,6 +39,7 @@ Pass a skill name from the table below to `--skill`. It matches the `name` field
 | [`git-commit`](skills/Development/git-commit/SKILL.md) | Drafts Git commit messages, checks the staged changes, and creates and verifies local commits when explicitly authorized. Use for “msg”, “commit msg”, “写提交信息”, “提交前检查”, “提交”, or “创建 commit” in a Git context. | `Development` | 1.0.0 |
 | [`upgrade-project-atomui`](skills/Development/upgrade-project-atomui/SKILL.md) | Assess or upgrade AtomUI NuGet packages in consuming apps and libraries. Check API breaks, migrate C#, AXAML and themes, and diagnose build or runtime regressions outside the framework repository. | `Development` | 1.3.0 |
 | [`review-and-fix-atomui-ecosystem-code-comments`](skills/Development/review-and-fix-atomui-ecosystem-code-comments/SKILL.md) | Use when reviewing or fixing source comments in AtomUI and its ecosystem projects, including missing XML documentation, control and theme contracts, or staged pre-commit comment reviews. | `Development` | 1.0.0 |
+| [`atomui-create-language-pack`](skills/Development/atomui-create-language-pack/SKILL.md) | Creates, updates and verifies static XLIFF 2.1 NuGet language packs when adding a locale or syncing translations for third-party or official components that use AtomUI Localization and standard PackageReference integration. | `Development` | 1.0.0 |
 
 [AtomUI source comment guidelines (v1.0 reference, Chinese)](skills/Development/review-and-fix-atomui-ecosystem-code-comments/references/atomui-code-comment-guidelines.md)
 
