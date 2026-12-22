@@ -49,6 +49,7 @@ npx skills add AtomUI/AtomUI.Skills/skills/<category_key>/<skill_key>
 | Key | 名称 | 分类 | 版本 | priority |
 | --- | --- | --- | --- | --- |
 | [`hello_world`](skills/AtomUIOSS/hello_world) | Hello World 示例技能 | AtomUIOSS | 1.0.0 | 1000 |
+| [`atomui_create_language_pack`](skills/AtomUIOSS/atomui_create_language_pack) | 创建与维护 AtomUI 多语言包 | AtomUIOSS | 1.0.0 | 1000 |
 
 ## 目录结构
 

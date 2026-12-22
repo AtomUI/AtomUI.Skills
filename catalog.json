@@ -10,6 +10,11 @@
           "key": "hello_world",
           "priority": 1000,
           "text": "Hello World 示例技能"
+        },
+        {
+          "key": "atomui_create_language_pack",
+          "priority": 1000,
+          "text": "创建与维护 AtomUI 多语言包"
         }
       ]
     }
